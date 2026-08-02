@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.local
+
+# data
+data/raw/
+data/cache/
+data/episodes/
+*.csv.gz
+*.parquet
+
+# outputs — keep tables / figures / logs / raw in repo; exclude only ephemeral run dirs
+outputs/runs/
+runs/
+*.pt
+*.ckpt
+# also exclude any large *.npz raw episodes that get re-generated
+data/
+
+# editor
+.vscode/
+.idea/
+.DS_Store

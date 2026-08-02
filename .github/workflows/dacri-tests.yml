@@ -1,0 +1,52 @@
+name: dacri-tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "dacri/**"
+      - ".github/workflows/dacri-tests.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "dacri/**"
+      - ".github/workflows/dacri-tests.yml"
+
+jobs:
+  test:
+    name: pytest dacri/tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dacri
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: dacri/requirements.txt
+
+      - name: Install libomp (lightgbm runtime dep)
+        run: sudo apt-get update && sudo apt-get install -y libomp-dev
+
+      - name: Install dacri (editable) + dev extras
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Show installed package versions
+        run: pip list
+
+      - name: Run unit tests (skip slow markers)
+        env:
+          # the explanation tests use DummyClient when no key is set
+          ANTHROPIC_API_KEY: ""
+        run: pytest tests/ -v -m "not slow" --maxfail=5 --tb=short

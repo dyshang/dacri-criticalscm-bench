@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated benchmark data — regenerate from seed=1234
+dacri/data/episodes/*/*.npz
+dacri/data/episodes/*/summary.json
+
+# Fetched public datasets — re-fetch with dacri/scripts/00_fetch_data.py
+dacri/data/
+
+# Logs. The Backblaze sanity log is evidence for §VI-K and is tracked.
+*.log
+!dacri/outputs/logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

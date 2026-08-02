@@ -1,0 +1,14 @@
+{
+  "DI": {
+    "min_frozen_vs_matched_on_mismatch": 1.015463142579668,
+    "mean_frozen_vs_matched_on_mismatch": 1.0590222590674783
+  },
+  "SE": {
+    "min_frozen_vs_matched_on_mismatch": 0.929507752985449,
+    "mean_frozen_vs_matched_on_mismatch": 1.0456912639813492
+  },
+  "CM": {
+    "min_frozen_vs_matched_on_mismatch": 0.49261678098476896,
+    "mean_frozen_vs_matched_on_mismatch": 0.8272781254169553
+  }
+}

@@ -1,0 +1,26 @@
+# Semiconductors disruption library (§7.2)
+
+templates:
+  - name: quality_hold_spike
+    target_node: quality_hold_rate
+    severity_kind: multiplicative
+    severity_range: [2.0, 5.0]
+    onset_kind: abrupt
+    onset_duration_range: [0, 0]
+    persistence_range: [3, 7]
+
+  - name: rework_yield_drop
+    target_node: rework_yield
+    severity_kind: multiplicative
+    severity_range: [0.70, 0.90]           # 10–30% below baseline
+    onset_kind: ramp
+    onset_duration_range: [2, 4]
+    persistence_range: [10, 21]
+
+  - name: supplier_lead_time_extension
+    target_node: supplier_lead_time
+    severity_kind: additive
+    severity_range: [7.0, 28.0]
+    onset_kind: ramp
+    onset_duration_range: [2, 5]
+    persistence_range: [14, 28]

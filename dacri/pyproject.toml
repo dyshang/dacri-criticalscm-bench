@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dacri"
+version = "0.1.0"
+description = "DACRI — Decision-Aware Causal Intervention Ranking for Critical Supply Chains."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+authors = [{ name = "Dingyan Shang" }]
+license = "MIT"
+
+dependencies = [
+    # Core numerics. Lower bounds avoid older incompatible builds. The numpy and
+    # scikit-learn upper bounds are load-bearing: numpy 2.x reductions differ from
+    # 1.26 in the last place, which is enough to flip a near-tie and move a stored
+    # NDCG figure. Keep these in sync with requirements.txt.
+    "numpy>=1.24,<2.0",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.3,<1.5",
+    "statsmodels>=0.14",
+    # deep learning (detectors, MLP ranker)
+    "torch>=2.0",
+    # lagged dependency graph estimation
+    "tigramite>=5.2",
+    # ranking
+    "lightgbm>=4.0",
+    # graphs / configs / I/O
+    "networkx>=3.0",
+    "pyyaml>=6.0",
+    "requests>=2.30",
+    # LLM (§8.7)
+    "anthropic>=0.30",
+    "transformers>=4.40",
+    "accelerate>=0.30",
+    # plotting + UX
+    "matplotlib>=3.7",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+gnn = [
+    # MTAD-GAT attention block runs on plain torch; install torch-geometric
+    # only if the upstream MTAD-GAT reference implementation is wired in.
+    "torch-geometric>=2.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dacri*"]
+exclude = ["tests*", "scripts*", "configs*", "outputs*", "data*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore::UserWarning:sklearn",
+    "ignore::DeprecationWarning",
+]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+]

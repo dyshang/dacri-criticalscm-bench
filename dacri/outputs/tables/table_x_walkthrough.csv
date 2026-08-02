@@ -1,0 +1,12 @@
+episode_seed,template,true_root,injection_time,detection_time,no_action_loss,candidate,lambdamart_rank,severity_rank,net_value,normalized_net_value,severity_feature,distance_to_service_risk
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,spare_buffer_level,1,10,24.92121809670394,0.04614047844561852,2.1248723525724653,1
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,asset_priority,2,11,0.0,0.0,1.8337831024295663,1
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,fleet_utilization,3,4,0.0,0.0,2.5511227037161475,1
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,rework_throughput,4,1,0.0,0.0,3.1063208001718383,2
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,supplier_lead_time,5,7,0.0,0.0,2.268440080091713,3
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,quality_hold_rate,6,9,0.0,0.0,2.19519995446542,4
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,recycler_recovery_yield,7,6,0.0,0.0,2.32023159788894,2
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,drive_failure_rate,8,2,0.0,0.0,3.055779335166035,3
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,spare_availability,9,8,16.178418395949578,0.02995359064656789,2.2081605976878205,2
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,reverse_logistics_inflow,10,3,0.0,0.0,2.8010112903086095,3
+2000001,fleet_fault_rate_spike,drive_failure_rate,49,54,540.1161612590614,repair_demand,11,5,0.0,0.0,2.446555229847023,2

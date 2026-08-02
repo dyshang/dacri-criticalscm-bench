@@ -1,0 +1,1 @@
+{"source": "DI", "target": "CM", "seed": 3, "in_domain": {"top1": 0.32, "top3": 0.915, "top5": 0.975, "ndcg5": 0.937207002276032, "loss_avoided_mean": 1.278417600469224}, "transferred": {"top1": 0.31, "top3": 0.595, "top5": 0.88, "ndcg5": 0.8500852227301908, "loss_avoided_mean": 1.2787986246615721}, "retention": {"top3": 0.6502732240437158, "loss_avoided": 1.0002980436065714}}

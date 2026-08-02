@@ -1,0 +1,1 @@
+{"archetype": "CM", "regime": "no_graph", "seed": 0, "top1": 0.45, "top3": 0.8, "top5": 0.9, "ndcg5": 0.7582300234307177, "loss_avoided_mean": 0.08314720959315697, "loss_avoided_std": 0.028428735142126283, "n_train_candidates_avg": 8.0}

@@ -1,0 +1,27 @@
+# Digital Infrastructure disruption library (§7.1)
+# severity ranges and lag windows per §7.1 paragraph 2.
+
+templates:
+  - name: recycler_yield_drop
+    target_node: recycler_recovery_yield
+    severity_kind: multiplicative
+    severity_range: [0.60, 0.85]           # 15–40% below baseline
+    onset_kind: ramp
+    onset_duration_range: [1, 3]           # days
+    persistence_range: [10, 21]
+
+  - name: fleet_fault_rate_spike
+    target_node: drive_failure_rate
+    severity_kind: multiplicative
+    severity_range: [1.5, 3.0]
+    onset_kind: abrupt
+    onset_duration_range: [0, 0]
+    persistence_range: [7, 21]
+
+  - name: supplier_lead_time_extension
+    target_node: supplier_lead_time
+    severity_kind: additive
+    severity_range: [5.0, 21.0]            # +5 to +21 days
+    onset_kind: ramp
+    onset_duration_range: [2, 5]
+    persistence_range: [14, 28]

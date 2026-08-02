@@ -1,0 +1,22 @@
+{
+  "prompt_version": "guarded-v1-124f816",
+  "generation_commit": "124f816853497b76a222cfa03e23d4c09592e61f",
+  "source_path": "dacri/scripts/research_scripts/20_guarded_explanation_study.py",
+  "encoding": "UTF-8",
+  "sha256": {
+    "json_schema": "db35777072031ebf583594e1a17f10408bf5c8143555d0c1577fbdbfbb281e94",
+    "generic_system_prompt": "b9a674e84c1c15354481f0cbef1e0bd9678205b39f61aeeb274b0cb0e91e94da",
+    "evidence_constrained_system_prompt": "0feab586d9d464c0156141405babedf6cbbe80ed985533cfb56cbac27b3d4986"
+  },
+  "generation_settings": {
+    "recorded_model_identifier": "deepseek-v4-flash",
+    "max_tokens": 320,
+    "temperature": 0.2,
+    "json_mode": true,
+    "thinking": "disabled",
+    "repeats_per_packet_per_prompt": 3,
+    "packets": 90,
+    "api_calls": 540
+  },
+  "note": "The version identifier was assigned during the final audit. Git history confirms that the prompt strings at the generation commit are byte-identical to the strings hashed here."
+}

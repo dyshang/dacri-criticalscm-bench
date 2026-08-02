@@ -1,0 +1,120 @@
+{
+  "archetype": "CM",
+  "nodes": [
+    "refined_material_demand",
+    "refined_material_availability",
+    "stockpile_buffer",
+    "recycler_recovery_yield",
+    "refining_purity_rate",
+    "allocation_shortfall",
+    "end_use_criticality",
+    "apparent_consumption",
+    "net_import_reliance"
+  ],
+  "edges": [
+    {
+      "src": "refining_purity_rate",
+      "dst": "refined_material_availability",
+      "weight": 0.55,
+      "lag": {
+        "kind": "uniform",
+        "params": {
+          "low": 4,
+          "high": 8
+        }
+      }
+    },
+    {
+      "src": "recycler_recovery_yield",
+      "dst": "refined_material_availability",
+      "weight": 0.3,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 4
+        }
+      }
+    },
+    {
+      "src": "net_import_reliance",
+      "dst": "refined_material_availability",
+      "weight": -0.3,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "refined_material_availability",
+      "dst": "stockpile_buffer",
+      "weight": 0.5,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "apparent_consumption",
+      "dst": "stockpile_buffer",
+      "weight": -0.4,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "refined_material_demand",
+      "dst": "apparent_consumption",
+      "weight": 0.55,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "refined_material_demand",
+      "dst": "allocation_shortfall",
+      "weight": 0.45,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "stockpile_buffer",
+      "dst": "allocation_shortfall",
+      "weight": -0.5,
+      "lag": {
+        "kind": "uniform",
+        "params": {
+          "low": 2,
+          "high": 4
+        }
+      }
+    },
+    {
+      "src": "end_use_criticality",
+      "dst": "allocation_shortfall",
+      "weight": 0.25,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    }
+  ],
+  "time_unit": "week",
+  "ar_order": 4,
+  "seasonal_period": 52
+}

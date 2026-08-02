@@ -1,0 +1,9 @@
+{
+  "api_calls": 540,
+  "prompt_tokens": 525159,
+  "completion_tokens": 147383,
+  "total_tokens": 672542,
+  "cache_hit_tokens": 83840,
+  "cache_miss_tokens": 441319,
+  "v4_flash_cost_usd_all_input_cache_miss_upper_bound": 0.11478950000000002
+}

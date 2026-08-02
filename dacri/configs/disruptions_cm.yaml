@@ -1,0 +1,26 @@
+# Critical Materials disruption library (§7.3). Time unit = weeks.
+
+templates:
+  - name: refining_purity_decline
+    target_node: refining_purity_rate
+    severity_kind: additive
+    severity_range: [-10.0, -3.0]          # 3–10 percentage points below baseline
+    onset_kind: ramp
+    onset_duration_range: [4, 8]
+    persistence_range: [8, 16]
+
+  - name: export_restriction
+    target_node: refined_material_availability
+    severity_kind: multiplicative
+    severity_range: [0.50, 0.80]           # 20–50% cut
+    onset_kind: abrupt
+    onset_duration_range: [0, 0]
+    persistence_range: [8, 16]
+
+  - name: stockpile_draw
+    target_node: stockpile_buffer
+    severity_kind: multiplicative
+    severity_range: [0.40, 0.70]           # 30–60% reduction
+    onset_kind: ramp
+    onset_duration_range: [6, 12]
+    persistence_range: [8, 16]

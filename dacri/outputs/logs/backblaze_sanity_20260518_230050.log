@@ -1,0 +1,30 @@
+run timestamp: 20260518_230050
+quarter: data/raw/backblaze/data_Q1_2024
+methods: ['ewma_mad', 'isolation_forest']
+FAR budget: 1.0/month, pre-failure window: 30 days
+
+[load] reading CSVs from data/raw/backblaze/data_Q1_2024
+[load] drive-days: 25,189,213  unique drives: 291,331
+[load] failed drives: 978  clean drives: 290,353
+[index] grouping by serial ...
+[index] 291,331 drive traces materialized
+
+[evaluate] ewma_mad
+  fitting ewma_mad on 34,483 drive-days ...
+  threshold @ FAR≤1.0/month = 8590065666000000.0000
+  evaluating lead time on 978 failed drives ...
+  failed drives evaluated: 42
+  median lead time: 29.00 days  IQR [4.50, 29.00]
+  false alarms / 1 000 drive-days: 0.057
+  raw lead times -> outputs/raw/backblaze_leadtimes_ewma_mad_20260518_230050.json
+
+[evaluate] isolation_forest
+  fitting isolation_forest on 34,483 drive-days ...
+  threshold @ FAR≤1.0/month = 0.6886
+  evaluating lead time on 978 failed drives ...
+  failed drives evaluated: 379
+  median lead time: 21.00 days  IQR [7.50, 29.00]
+  false alarms / 1 000 drive-days: 0.057
+  raw lead times -> outputs/raw/backblaze_leadtimes_isolation_forest_20260518_230050.json
+
+[done] Table IX -> outputs/tables/table_ix_backblaze.csv

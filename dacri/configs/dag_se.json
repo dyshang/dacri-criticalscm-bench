@@ -1,0 +1,122 @@
+{
+  "archetype": "SE",
+  "nodes": [
+    "production_yield",
+    "quality_hold_rate",
+    "rework_yield",
+    "component_capacity",
+    "component_inventory",
+    "supplier_lead_time",
+    "production_demand",
+    "production_delay",
+    "product_priority",
+    "customer_allocation_pressure"
+  ],
+  "edges": [
+    {
+      "src": "production_yield",
+      "dst": "component_capacity",
+      "weight": 0.45,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "supplier_lead_time",
+      "dst": "component_capacity",
+      "weight": -0.5,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 7
+        }
+      }
+    },
+    {
+      "src": "quality_hold_rate",
+      "dst": "component_inventory",
+      "weight": -0.45,
+      "lag": {
+        "kind": "uniform",
+        "params": {
+          "low": 3,
+          "high": 7
+        }
+      }
+    },
+    {
+      "src": "rework_yield",
+      "dst": "component_inventory",
+      "weight": 0.4,
+      "lag": {
+        "kind": "uniform",
+        "params": {
+          "low": 5,
+          "high": 10
+        }
+      }
+    },
+    {
+      "src": "component_capacity",
+      "dst": "component_inventory",
+      "weight": 0.5,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "production_demand",
+      "dst": "customer_allocation_pressure",
+      "weight": 0.5,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "component_inventory",
+      "dst": "production_delay",
+      "weight": -0.55,
+      "lag": {
+        "kind": "uniform",
+        "params": {
+          "low": 2,
+          "high": 5
+        }
+      }
+    },
+    {
+      "src": "customer_allocation_pressure",
+      "dst": "production_delay",
+      "weight": 0.35,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    },
+    {
+      "src": "product_priority",
+      "dst": "production_delay",
+      "weight": 0.25,
+      "lag": {
+        "kind": "constant",
+        "params": {
+          "value": 1
+        }
+      }
+    }
+  ],
+  "time_unit": "day",
+  "ar_order": 4,
+  "seasonal_period": null
+}

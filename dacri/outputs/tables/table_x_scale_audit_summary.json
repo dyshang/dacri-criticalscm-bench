@@ -1,0 +1,41 @@
+{
+  "service_risk_nodes": [
+    {
+      "archetype": "DI",
+      "node": "downtime_risk",
+      "calibrated_std": 0.04,
+      "simulated_std": 23.612165596983136,
+      "dispersion_ratio": 590.3041399245784
+    },
+    {
+      "archetype": "SE",
+      "node": "production_delay",
+      "calibrated_std": 0.3,
+      "simulated_std": 90.50415924899549,
+      "dispersion_ratio": 301.680530829985
+    },
+    {
+      "archetype": "CM",
+      "node": "allocation_shortfall",
+      "calibrated_std": 0.05,
+      "simulated_std": 0.29038521381168014,
+      "dispersion_ratio": 5.807704276233602
+    }
+  ],
+  "phi_pinned_at_floor_overall": {
+    "CM": 0.51875,
+    "DI": 0.5121212121212122,
+    "SE": 0.47777777777777775
+  },
+  "phi_pinned_at_floor_for_disruption_targets": {
+    "CM": 0.75,
+    "DI": 0.8777777777777778,
+    "SE": 0.45
+  },
+  "settings": {
+    "alpha": 0.75,
+    "floor": 0.1,
+    "n_seeds": 5,
+    "n_episodes": 60
+  }
+}

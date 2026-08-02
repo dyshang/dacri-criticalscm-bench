@@ -1,0 +1,20 @@
+{
+  "DI": {
+    "min_always_act_faithful_stochastic": -0.23410500791315475,
+    "always_act_ever_negative": true,
+    "deployable_recovers_nonnegative": true,
+    "min_deployable_abstain_faithful_stochastic": 0.0
+  },
+  "SE": {
+    "min_always_act_faithful_stochastic": -0.23214891319104589,
+    "always_act_ever_negative": true,
+    "deployable_recovers_nonnegative": false,
+    "min_deployable_abstain_faithful_stochastic": -0.003699942290198185
+  },
+  "CM": {
+    "min_always_act_faithful_stochastic": -0.04116972171202165,
+    "always_act_ever_negative": true,
+    "deployable_recovers_nonnegative": true,
+    "min_deployable_abstain_faithful_stochastic": 0.0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "packets": 90,
+  "no_action_packets": 11,
+  "llm_conditions": 2,
+  "reported_conditions": 4,
+  "repeats": 3,
+  "api_calls": 540,
+  "estimated_input_tokens": 354638,
+  "estimated_output_tokens": 118800,
+  "estimated_v4_flash_cost_usd_cache_miss": 0.08291332000000001
+}

@@ -1,0 +1,5 @@
+condition,n_outputs,n_packets,format_valid_rate,first_pass_accept_rate,decision_preserved_rate,entity_grounded_rate,edge_grounded_rate,lag_grounded_rate,number_grounded_rate,language_ok_rate,template_fallback_rate,modal_stability,mean_latency_s,prompt_tokens,completion_tokens,exact_stable_packet_rate
+deterministic_template,270,90,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0,0,1.0
+evidence_constrained,270,90,1.0,0.9037037037037037,1.0,1.0,1.0,1.0,1.0,0.9037037037037037,0.0,0.337037037037037,2.3758259259259256,180273,50119,0.0
+evidence_constrained_guarded,270,90,1.0,0.9037037037037037,1.0,1.0,1.0,1.0,1.0,1.0,0.0962962962962963,0.3592592592592593,2.3758259259259256,180273,50119,0.022222222222222223
+generic,270,90,1.0,0.7407407407407407,1.0,1.0,1.0,1.0,0.9925925925925926,0.7444444444444445,0.0,0.3333333333333333,2.3591037037037035,164613,47145,0.0

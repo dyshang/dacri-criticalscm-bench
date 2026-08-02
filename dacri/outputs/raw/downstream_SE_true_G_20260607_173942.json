@@ -1,0 +1,1 @@
+{"archetype": "SE", "regime": "true_G", "seed": 0, "top1": 0.0, "top3": 0.35, "top5": 0.7, "ndcg5": 0.7660113275347801, "loss_avoided_mean": 0.3293617015354323, "loss_avoided_std": 0.2931567549287547, "n_train_candidates_avg": 9.0}

@@ -1,0 +1,7 @@
+{
+  "metric": "first_pass_accepted",
+  "paired_outputs": 270,
+  "generic_ok_constrained_fail": 15,
+  "generic_fail_constrained_ok": 59,
+  "exact_mcnemar_binomial_p_two_sided": 2.5534220074411045e-07
+}

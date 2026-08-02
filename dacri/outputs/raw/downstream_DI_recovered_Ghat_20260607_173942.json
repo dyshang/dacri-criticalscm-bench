@@ -1,0 +1,1 @@
+{"archetype": "DI", "regime": "recovered_Ghat", "seed": 0, "top1": 0.0, "top3": 0.3, "top5": 0.65, "ndcg5": 0.6334792438275947, "loss_avoided_mean": 0.2132511090160986, "loss_avoided_std": 0.21467457705669754, "n_train_candidates_avg": 11.0}

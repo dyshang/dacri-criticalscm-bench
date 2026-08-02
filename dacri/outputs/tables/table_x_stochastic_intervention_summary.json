@@ -1,0 +1,17 @@
+{
+  "DI": {
+    "min_frozen_retention_on_stochastic": 0.13416972795959792,
+    "max_selection_shift": 0.37,
+    "max_no_action_optimal": 0.84
+  },
+  "SE": {
+    "min_frozen_retention_on_stochastic": 0.0,
+    "max_selection_shift": 0.22,
+    "max_no_action_optimal": 0.99
+  },
+  "CM": {
+    "min_frozen_retention_on_stochastic": 0.05635460450725665,
+    "max_selection_shift": 0.63,
+    "max_no_action_optimal": 0.94
+  }
+}
